@@ -1,0 +1,188 @@
+RW6
+  ❏ Marker sign to be installed
+   ✔️ 1 x for AGB marker to be installed
+   ✔️ 6 x cable sign to be installed
+   ❏ 1x agb sign to be installed at marker
+  ✔️ 2x Removed old sign at cable splice and changed for new label
+  ✔️ Remove existing BCC marker signs
+  ✔️ Install labels for cables inside tru
+  ✔️ AGB Junction box cables labelled
+  ✔️ Old splice kits to be cut off and BP connected to terminate
+
+Kholo creek
+  ✔️ Marker sign to be installed
+   ✔️ 1 x AGB signed installed at AJB
+   ✔️ 2 x cable sign to be installed
+  ✔️ Remove existing marker signs with old seqwatwe number
+  ✔️ Install Seqwater label signage to tru Front
+  ✔️ earth tag to be place in earth pit
+  ✔️ Door stay to be installed
+  ✔️ Main switch and isolated elsewhere traffolyte label to be installed at breaker
+  ✔️ Remove TRU traffolite label and place nylon washers + m3 nuts on fasteners
+  ✔️ AC cables to be clipped to rear panel and excess pushed into gland
+  ✔️ Install labels for cables inside tru
+
+Moggil road
+  ❏ AGB Junction box cables labelled
+  ❏ Marker sign to be installed
+   ❏ 1 1950x AGB signed to be installed near post-pit
+   ❏ 2 1950mm x cable sign to be installed
+  ✔️ Door stay to be installed
+  ✔️ Main switch and isolated elsewhere traffolyte label to be installed at breaker
+  ✔️ Install labels for cables inside tru
+  ✔️ Remove TRU traffolite label and place nylon washers + m3 nuts on fasteners
+  ✔️ AC cables to be clipped to rear panel and excess pushed into gland
+  ✔️ Install Seqwater label signage to tru Front
+
+Pullenvale road
+  ✔️ Marker sign to be installed
+   ✔️ 1 x AGB signed to be installed near post-pit
+   ✔️ 6 x cable sign to be installed
+   ✔️ 1 x extra marker signs installed, marker post re-used from old ones
+  ✔️ Door stay to be installed
+  ✔️ Main switch and isolated elsewhere traffolyte label to be installed at breaker
+  ✔️ Remove TRU traffolite label and place nylon washers + m3 nuts on fasteners
+  ✔️ AC cables to be clipped to rear panel and excess pushed into gland
+  ✔️ Install Seqwater label signage to tru Front
+  ✔️ Install labels for cables inside tru
+
+Boblynne street
+  ✔️ Removed old agb BBC marker sign
+  ✔️ Remove old tru sign from the tru
+  ✔️ Remove TRU traffolite label and place nylon washers + m3 nuts on fasteners
+  ✔️ Authorised personnel sticker
+  ✔️ Install Seqwater label signage to tru Front
+  ✔️ AC cables to be clipped to rear panel and excess pushed into gland
+  ✔️ AGB and cable Marker sign to be installed
+   ✔️ 3 x cable signs to be installed
+   ✔️ 1 x agb marker signed
+  ✔️ Install labels for cables inside tru
+  ✔️ Door stay to be installed
+  ✔️ Main switch and isolated elsewhere traffolyte label to be installed at breaker
+
+Jesmond road
+  ❏ AJB labels to be confirmed. cables at Test point beside tru are not anodes
+  ✔️ AGB and cable Marker sign to be installed
+   ✔️ 2 x cable signs to be installed
+   ✔️ 1 x agb marker signed
+  ✔️ Install Seqwater label signage to tru Front
+  ✔️ AC cables to be clipped to rear panel and excess pushed into gland
+  ✔️ Remove TRU traffolite label and place nylon washers + m3 nuts on fasteners
+  ✔️ Authorised personnel sticker
+  ✔️ Main switch and isolated elsewhere traffolyte label to be installed at breaker
+  ✔️ Door stay to be installed
+  ✔️ Install labels for cables inside tru
+
+Bennette avenue
+  ✔️ Marker sign to be installed
+   ✔️ 1 x AGB signed to be installed near post
+   ✔️ 1 x cable sign to be installed
+  ✔️ AC cables to be clipped to rear panel and excess pushed into gland
+  ✔️ Install Seqwater label signage to tru Front
+  ✔️ Remove TRU traffolite label and place nylon washers + m3 nuts on fasteners
+  ✔️ Install labels for cables inside tru
+  ✔️ Main switch and isolated elsewhere traffolyte label to be installed at breaker
+  ✔️ Door stay to be installed
+
+Boundary road
+  ❏ Labelled cables at agb test point - info in agb pin in fulcrum
+  ✔️ Authorised personnel sticker
+  ✔️ Door stay to be installed
+  ✔️ Main switch and isolated elsewhere traffolyte label to be installed at breaker
+  ✔️ Install labels for cables inside tru
+  ✔️ Remove TRU traffolite label and place nylon washers + m3 nuts on fasteners
+  ✔️ AGB and cable Marker sign to be installed
+   ✔️ 3 x cable signs to be installed
+   ✔️ 1 x agb marker signed
+  ✔️ AC cables to be clipped to rear panel and excess pushed into gland
+  ✔️ Install Seqwater label signage to tru Front
+
+Leeds street
+  ❏ AGB and cable Marker sign to be installed
+   ✔️ 4 x cable signs to be installed
+   ✔️ 1 x post for agb sign
+   ❏ 1x sign to be installed at agb-tp location
+  ❏ Install Seqwater label signage to tru Front
+  ✔️ Labelled cables at agb test point - info in agb pin in fulcrum
+  ✔️ Remove old marker signs
+   ❏ 2 x marker signs removed
+  ✔️ AC cables to be clipped to rear panel and excess pushed into gland
+  ✔️ Remove TRU traffolite label and place nylon washers + m3 nuts on fasteners
+  ✔️ Install labels for cables inside tru
+  ✔️ Main switch and isolated elsewhere traffolyte label to be installed at breaker
+  ✔️ Authorised personnel sticker
+  ✔️ Door stay to be installed
+  ✔️ Wheel rutting at end of anode bed to be smoothed over
+
+Gowan road
+  ✔️ Wheel rutting at end of anode bed to be smoothed over
+  ✔️ Install anode and positive header cable at pits
+  ✔️ Door stay to be installed
+  ✔️ Main switch and isolated elsewhere traffolyte label to be installed at breaker
+  ✔️ Install labels for cables inside tru
+  ✔️ Remove TRU traffolite label and place nylon washers + m3 nuts on fasteners
+  ✔️ AC cables to be clipped to rear panel and excess pushed into gland
+  ✔️ Install Seqwater label signage to tru Front
+  ✔️ AGB and cable Marker sign to be installed
+   ✔️ 4 x signs to be installed
+   ✔️ 1 x sign removed
+
+Serpentine road
+  ✔️ Install labels for cables inside tru
+  ✔️ AGB abd cable Marker sign to be SS-Ziptied to fence
+  ✔️ AC cables to be clipped to rear panel and excess pushed into gland
+  ✔️ Install Seqwater label signage to tru Front
+  ✔️ Remove TRU traffolite lavel and place nylon washers + m3 nuts on fasteners
+  ✔️ Main switch and isolated elsewhere traffolyte label to be installed at breaker
+
+Graham road
+  ✔️ Marker sign to be installed
+   ✔️ 1 x AGB signed to be installed near pole
+   ✔️ 4 x cable sign to be installed
+  ✔️ Install labels for cables inside tru
+  ✔️ Remove TRU traffolite label and place nylon washers + m3 nuts on fasteners
+  ✔️ Door stay to be installed
+  ✔️ AC cables to be clipped to rear panel and excess pushed into gland
+  ✔️ Install Seqwater label signage to tru Front
+  ✔️ Main switch and isolated elsewhere traffolyte label to be installed at breaker
+
+Shelgate street
+  ✔️ AGB Junction box cables labelled
+  ✔️ Marker sign to be installed
+   ✔️ 1 x AGB signed to be installed near post-pit
+   ✔️ 3 x cable sign to be installed
+  ✔️ Remove existing marker signs with old seqwatwe number
+  ✔️ Install Seqwater label signage to tru Front
+  ✔️ AC cables to be clipped to rear panel and excess pushed into gland
+  ✔️ Remove TRU traffolite label and place nylon washers + m3 nuts on fasteners
+  ✔️ Install labels for cables inside tru
+  ✔️ Main switch and isolated elsewhere traffolyte label to be installed at breaker
+  ✔️ Door stay to be installed
+
+Carinya street
+  ❏ Install agb label at marker sign
+  ✔️ Label Junction box and anode pits cables
+  ✔️ Installed 2 x cable post marker and sign
+  ✔️ Label tru pipe and positive cable
+  ✔️ Installed 1 x marker sign at AGB position
+
+Strickland Terrace
+  ❏ Marker sign to be installed
+   ❏ 1 x AGB signed to be installed near post-pit
+   ❏ 3 x cable sign to be installed
+  ✔️ Earth tag installed inside pit
+  ✔️ Door stay to be installed
+  ✔️ Main switch and isolated elsewhere traffolyte label to be installed at breaker
+  ✔️ Install labels for cables inside tru
+  ✔️ Remove TRU traffolite label and place nylon washers + m3 nuts on fasteners
+  ✔️ AC cables to be clipped to rear panel and excess pushed into gland
+  ✔️ Install Seqwater label signage to tru Front
+
+Jolimont - not visited
+  ❏ Installed 1 x marker sign at AGB position
+  ❏ Installed 2 x cable post marker and sign
+  ❏ Label JB cables
+
+Kremzow road - not visited
+Michale avenue - not visited
+Alice street - not visited
